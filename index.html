@@ -41,7 +41,7 @@ nav{max-width:1180px;margin:0 auto;padding:18px 28px;display:flex;justify-conten
 .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
 .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:44px 0 30px}
 .eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#c97b43;font-weight:700;margin:0 0 20px}
-h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(40px,6vw,68px);line-height:1.08;font-weight:500;margin:0 0 24px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(30px,6vw,68px);line-height:1.08;font-weight:500;margin:0 0 24px}
 h1 em{color:#d97a3f}
 .lead{font-size:17px;line-height:1.6;color:#5a655e;max-width:520px;margin:0 0 32px}
 .btns{display:flex;gap:12px;flex-wrap:wrap}
@@ -63,7 +63,7 @@ h1 em{color:#d97a3f}
 .mpill{color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 20px;border-radius:999px;box-shadow:0 10px 24px rgba(32,48,42,.25)}
 .mpill.wa{background:#25b364}.mpill.max{background:linear-gradient(135deg,#7b61ff,#a259ff)}.mpill.tg{background:#2aabee}
 section{padding:76px 0 8px}
-h2{font-family:Georgia,serif;font-size:clamp(30px,4.4vw,44px);font-weight:500;margin:0}
+h2{font-family:Georgia,serif;font-size:clamp(26px,4.4vw,44px);font-weight:500;margin:0}
 h2 em{color:#d97a3f}
 .sub{color:#6a756d;max-width:640px;line-height:1.6;margin:12px 0 34px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
@@ -91,8 +91,42 @@ td .d{color:#75807a;font-size:14px;display:block;margin-top:3px}
 .contact h2{font-size:clamp(34px,5.4vw,56px);margin-bottom:16px}
 .contact p{color:#5a655e;max-width:580px;margin:0 auto 34px;line-height:1.6}
 footer{border-top:1px solid #e9e0cf;padding:26px;text-align:center;color:#9a8d76;font-size:13px;line-height:1.7}
+img{max-width:100%} body{overflow-x:hidden}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:20px}
+.tscroll table{min-width:540px}
 @media(max-width:900px){.hero{grid-template-columns:1fr}.collage{height:460px}.vgrid{grid-template-columns:1fr}}
-@media(max-width:640px){.navlinks .nl{display:none}.collage{height:400px}.mpills{right:auto;left:0}}
+@media(max-width:640px){
+.navlinks .nl{display:none}
+nav{padding:14px 16px}
+.wrap{padding:0 16px}
+.hero{padding:28px 0 22px;gap:30px}
+.collage{height:400px}
+.collage .small img{height:120px}
+.collage .card2 img{height:135px}
+.mpills{right:auto;left:0}
+section{padding:52px 0 4px}
+.sub{margin-bottom:24px}
+.grid{gap:14px}
+.grid:not(.svcs){grid-template-columns:repeat(2,1fr);gap:12px}
+.work img{height:auto;aspect-ratio:4/3}
+.work .t{padding:10px 2px 0}
+.work h3{font-size:15px}
+.work p{font-size:12.5px}
+.svc{padding:20px}
+.svc h3{font-size:19px}
+.stats{gap:22px;margin-top:30px}
+.stat b{font-size:20px}
+.btn{padding:14px 22px}
+.btns .btn{flex:1;text-align:center}
+.contact .mpill{padding:14px 18px!important;font-size:15px!important}
+.contact{padding:64px 16px 56px}
+td,th{padding:14px 14px}
+td.prrice{font-size:15px}
+.micon{width:40px;height:40px}
+footer{padding:22px 16px}
+.lead{font-size:16px}
+}
+@media(max-width:400px){.collage{height:340px}.collage .small img{height:100px}.collage .card2 img{height:112px}}
 </style></head><body>
 <nav>
 <a class="brand" href="#"><span class="mark">К</span><span class="bt"><b>КАДР</b><span>AI-студия · Санкт-Петербург</span></span></a>
@@ -132,7 +166,7 @@ footer{border-top:1px solid #e9e0cf;padding:26px;text-align:center;color:#9a8d76
 <section id="services">
 <h2>Услуги <em>студии</em></h2>
 <p class="sub">Четыре направления, одна задача — чтобы ваш бизнес выглядел дорого в онлайне. Простые задачи делаю за 1 день.</p>
-<div class="grid">
+<div class="grid svcs">
 <div class="svc"><div class="ico">💻</div><h3>Генерация сайтов</h3><p>Лендинг под ключ: структура, продающие тексты, картинки и оформление страницы.</p><div class="pr">от 2 000 ₽<small>1 день</small></div></div>
 <div class="svc"><div class="ico">🎬</div><h3>Видео</h3><p>Короткие ролики 15–30 секунд для Reels/Shorts из AI-кадров: сценарий, субтитры и монтаж.</p><div class="pr">от 700 ₽<small>1 день</small></div></div>
 <div class="svc"><div class="ico">📸</div><h3>AI-фотосессии</h3><p>Серия фотографий по 3–5 вашим селфи: студия, улица, деловой или творческий образ.</p><div class="pr">1 000–1 500 ₽<small>5 фото · 1 день</small></div></div>
@@ -217,13 +251,13 @@ footer{border-top:1px solid #e9e0cf;padding:26px;text-align:center;color:#9a8d76
 <section id="prices">
 <h2>Цены</h2>
 <p class="sub">Честные стартовые цены за простые задачи. Точную стоимость вашего проекта назову после короткого брифа — бесплатно.</p>
-<table>
+<div class="tscroll"><table>
 <tr><th>Услуга</th><th>Что входит</th><th>Цена</th><th>Срок</th></tr>
 <tr><td><b>Сайт-лендинг</b><span class="d">текст + картинки + страница</span></td><td>Структура, тексты, AI-изображения, адаптив под телефон</td><td class="prrice">от 2 000 ₽</td><td class="days">1 день</td></tr>
 <tr><td><b>Видео 15–30 сек</b><span class="d">Reels / Shorts / ВК</span></td><td>Сценарий, AI-кадры, монтаж, субтитры</td><td class="prrice">от 700 ₽</td><td class="days">1 день</td></tr>
 <tr><td><b>AI-фотосессия</b><span class="d">5 фотографий с ваших селфи</span></td><td>1 образ и локация на выбор, 2 правки</td><td class="prrice">1 000–1 500 ₽</td><td class="days">1 день</td></tr>
 <tr><td><b>Картинки и арт</b><span class="d">постеры, баннеры, иллюстрации</span></td><td>2–3 варианта на выбор, 2 правки</td><td class="prrice">от 500 ₽</td><td class="days">1 день</td></tr>
-</table>
+</table></div>
 <p class="sub" style="margin-top:16px">Комплект из нескольких услуг — со скидкой 10%.</p>
 </section>
 </div>
