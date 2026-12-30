@@ -274,4 +274,12 @@ footer{padding:22px 16px}
 </div>
 
 <footer>КАДР · AI-студия · Санкт-Петербург</footer>
+<script>
+if('scrollRestoration' in history){history.scrollRestoration='manual';}
+function _toTop(){try{window.scrollTo({top:0,left:0,behavior:'instant'});}catch(e){window.scrollTo(0,0);}}
+_toTop();
+document.addEventListener('DOMContentLoaded',_toTop);
+window.addEventListener('load',function(){_toTop();if(location.hash){history.replaceState(null,'',location.pathname+location.search);}});
+window.addEventListener('pageshow',_toTop);
+</script>
 </body></html>
