@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kadraistudio.github.io/sitemap.xml
+Sitemap: https://dublstudio.github.io/sitemap.xml
